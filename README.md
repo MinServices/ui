@@ -1,30 +1,41 @@
-## Library Ui using @radixUi and shadcn/ui
+# `@min98/ui`
 
-<!-- @import "[TOC]" {cmd="toc" depthFrom=1 depthTo=6 orderedList=false} -->
+React UI component library built on **Radix UI** primitives, **shadcn/ui**, and **Tailwind CSS v4** CSS-first tokens — featuring **90 components**, **15 semantic color variants**, **12 dialog/sheet sizes**, **React Hook Form + Zod** form controls, **TanStack DataTable**, **DateTime/RangeTime pickers**, **CodeBlock**, **Trace**, **MessageScroller**, and **Questionnaire**.
 
-<!-- code_chunk_output -->
+## Documentation & AI Agent Endpoints
 
-- [Library Ui using @radixUi and shadcn/ui](#library-ui-using-radixui-and-shadcnui)
-- [Documents](#documents)
-- [Example use custom components](#example-use-custom-components)
-- [config tailwind](#config-tailwind)
+All interactive documentation, live component playgrounds, Props API tables, and AI agent integrations are hosted at **[https://ui.min-services.com](https://ui.min-services.com)**:
 
-<!-- /code_chunk_output -->
+- **Interactive Documentation Home**: [https://ui.min-services.com](https://ui.min-services.com)
+- **90 Component Pages**: [https://ui.min-services.com/docs](https://ui.min-services.com/docs)
+- **Foundational Guides (Tailwind CSS v4, Colors/Sizes, Forms, DataTable)**: [https://ui.min-services.com/guides](https://ui.min-services.com/guides)
+- **Component Search**: [https://ui.min-services.com/search](https://ui.min-services.com/search)
+- **MCP Server Setup & Playground (`/api/mcp`)**: [https://ui.min-services.com/mcp](https://ui.min-services.com/mcp)
+- **Agent Skill (`SKILL.md` & Catalog Reference)**: [https://ui.min-services.com/skills](https://ui.min-services.com/skills)
+- **LLM Context Indexes**:
+  - Concise Index: [https://ui.min-services.com/llms.txt](https://ui.min-services.com/llms.txt)
+  - Complete API Reference: [https://ui.min-services.com/llms-full.txt](https://ui.min-services.com/llms-full.txt)
 
-## Documents
+## Installation
 
-https://ui.shadcn.com/docs
+```bash
+npm install @min98/ui @iconify/react
+# or
+pnpm add @min98/ui @iconify/react
+```
 
-## Example use custom components
+## Tailwind CSS v4 Setup
 
-[Example](Example.md)
+Import the compiled Tailwind CSS v4 preset directly in your main stylesheet (e.g. `src/app/globals.css`) — includes `@source`, `@custom-variant dark`, `tw-animate-css`, `@theme inline`, and Light/Dark CSS variables (`:where(:root)`):
 
-## config tailwind
+```css
+@import "tailwindcss";
+@import "@min98/ui/styles.css";
+```
 
-- js
+If your project defines its own custom `@theme` rules and only needs the default Light/Dark CSS variables:
 
-[Config Tailwindcss js](https://github.com/Min9802/ui/blob/main/tailwind.config.js)
-
-- ts
-
-[Config Tailwindcss ts](https://github.com/Min9802/ui/blob/main/tailwind.config.ts)
+```css
+@import "tailwindcss";
+@import "@min98/ui/tokens.css";
+```

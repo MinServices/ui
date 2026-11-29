@@ -41,10 +41,8 @@ jobs:
           cp -r src-repo/lib public-repo/lib
           cp src-repo/package.json public-repo/package.json
           cp src-repo/tsup.config.ts public-repo/tsup.config.ts
-          cp src-repo/tailwind.config.js public-repo/tailwind.config.js
-          cp src-repo/tailwind.config.ts public-repo/tailwind.config.ts
+          rm -f public-repo/tailwind.config.js public-repo/tailwind.config.ts public-repo/postcss.config.js public-repo/Example.md
           cp src-repo/README.md public-repo/README.md
-          cp src-repo/Example.md public-repo/Example.md
           mkdir -p public-repo/.github/workflows
           cp src-repo/.github/workflows/publish.yml public-repo/.github/workflows/publish.yml
           cd public-repo
