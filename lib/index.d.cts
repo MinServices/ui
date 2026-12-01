@@ -82,7 +82,7 @@ declare const cva: <T>(base?: ClassValue, config?: Config<T>) => (props?: Props<
 type Color = "default" | "dark" | "light" | "primary" | "secondary" | "success" | "info" | "warning" | "danger" | "primary-light" | "secondary-light" | "success-light" | "info-light" | "warning-light" | "danger-light" | undefined;
 
 declare const buttonVariants: (props?: ({
-    variant?: "link" | "fill" | "default" | "icon" | "secondary" | "success" | "info" | "warning" | "outline" | "glass" | "ghost" | "destructive" | null | undefined;
+    variant?: "link" | "fill" | "default" | "icon" | "outline" | "glass" | "ghost" | null | undefined;
     color?: "default" | "dark" | "light" | "primary" | "secondary" | "success" | "info" | "warning" | "danger" | "primary-light" | "secondary-light" | "success-light" | "info-light" | "warning-light" | "danger-light" | null | undefined;
     size?: "default" | "icon" | "xs" | "sm" | "lg" | "icon-xs" | "icon-sm" | "icon-lg" | null | undefined;
 } & ClassProp) | undefined) => string;
@@ -166,7 +166,7 @@ declare function AvatarGroup({ className, ...props }: React$1.ComponentProps<"di
 declare function AvatarGroupCount({ className, ...props }: React$1.ComponentProps<"div">): React$1.JSX.Element;
 
 declare const badgeVariants: (props?: ({
-    variant?: "link" | "fill" | "default" | "secondary" | "success" | "info" | "warning" | "outline" | "ghost" | "destructive" | null | undefined;
+    variant?: "link" | "fill" | "default" | "outline" | "ghost" | null | undefined;
     color?: "default" | "dark" | "light" | "primary" | "secondary" | "success" | "info" | "warning" | "danger" | "primary-light" | "secondary-light" | "success-light" | "info-light" | "warning-light" | "danger-light" | null | undefined;
 } & ClassProp) | undefined) => string;
 interface BadgeCustom extends React$1.HTMLAttributes<HTMLSpanElement> {
